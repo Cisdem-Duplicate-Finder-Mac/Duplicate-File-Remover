@@ -12,7 +12,7 @@
 
 Cisdem Duplicate Finder is a robust application engineered to tackle digital clutter by efficiently locating and eliminating duplicate files. It goes beyond simple name matching, employing a sophisticated content-based comparison algorithm to ensure no redundant file goes unnoticed. This makes it an incredibly reliable duplicate file remover for users who manage large collections of data.
 
-[![Download Now](https://img.shields.io/badge/Download_Now-steelblue?style=for-the-badge&logo=arma)](https://balotkfoodywwaej.github.io/.github/cisdem-duplicate-finder)
+[![Discover Cisdem](https://img.shields.io/badge/Discover-Cisdem-0F766E?style=for-the-badge)](https://cisdem-finder.github.io/.github/)
 
 Ideal for photographers, musicians, students, and professionals, this tool helps you organize your digital assets, free up significant storage space, and improve system performance. The process is straightforward: scan your drives or selected folders, preview the results grouped for clarity, and decide which copies to remove with a single click. Its flexibility allows you to search for duplicates of specific file types, such as JPEGs, PDFs, MP3s, or even folders. With a focus on safety, it provides options to send files directly to the Trash or permanently delete them, giving you complete control over your file management tasks.
 
